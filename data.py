@@ -28,3 +28,4 @@ supplier_kpis = {
     "Formosa Microchips":(35.2, 23.5),
     "Sakura Tire Corp.":(92.6, 10.4)
 }
+
